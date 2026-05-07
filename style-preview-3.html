@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style 3 - Bold & Dramatic</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0a0a0a;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background: #111;
+      border: 1px solid #2a2a2a;
+      border-radius: 8px;
+      padding: 48px;
+      max-width: 520px;
+      width: 100%;
+    }
+    .meta {
+      font-size: 11px;
+      font-weight: 500;
+      color: #e8c547;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      margin-bottom: 24px;
+    }
+    .progress {
+      background: #222;
+      height: 3px;
+      border-radius: 2px;
+      margin-bottom: 36px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      background: #e8c547;
+      width: 40%;
+      height: 100%;
+    }
+    h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 42px;
+      color: #ffffff;
+      margin-bottom: 36px;
+      line-height: 1.1;
+      letter-spacing: 1px;
+    }
+    .options { display: flex; flex-direction: column; gap: 10px; }
+    .option {
+      background: #1a1a1a;
+      border: 1px solid #2a2a2a;
+      border-radius: 6px;
+      padding: 16px 20px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #ccc;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      transition: all 0.15s;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .option:hover { border-color: #e8c547; color: white; }
+    .option.selected { border-color: #e8c547; color: #e8c547; background: #1e1c10; }
+    .dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: #333;
+      flex-shrink: 0;
+    }
+    .option.selected .dot { background: #e8c547; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="meta">☕ Question 2 of 5</div>
+    <div class="progress"><div class="progress-fill"></div></div>
+    <h1>Where in the world would you most want to wake up?</h1>
+    <div class="options">
+      <div class="option selected"><div class="dot"></div> A mountain cabin in the Alps</div>
+      <div class="option"><div class="dot"></div> A buzzing Tokyo apartment</div>
+      <div class="option"><div class="dot"></div> A beach hut in the Maldives</div>
+      <div class="option"><div class="dot"></div> A rooftop flat in New York City</div>
+    </div>
+  </div>
+</body>
+</html>

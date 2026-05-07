@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style 2 - Minimal & Clean</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f9f9f7;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 4px;
+      padding: 56px;
+      max-width: 520px;
+      width: 100%;
+      border: 1px solid #e8e8e8;
+    }
+    .meta {
+      font-size: 11px;
+      font-weight: 500;
+      color: #aaa;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin-bottom: 32px;
+    }
+    h1 {
+      font-size: 22px;
+      font-weight: 400;
+      color: #111;
+      margin-bottom: 40px;
+      line-height: 1.5;
+    }
+    .progress {
+      width: 100%;
+      height: 1px;
+      background: #eee;
+      margin-bottom: 40px;
+      position: relative;
+    }
+    .progress-fill {
+      position: absolute;
+      left: 0; top: 0;
+      height: 1px;
+      width: 40%;
+      background: #111;
+    }
+    .options { display: flex; flex-direction: column; gap: 0; }
+    .option {
+      border: none;
+      border-bottom: 1px solid #eee;
+      padding: 18px 0;
+      font-size: 15px;
+      font-weight: 400;
+      color: #333;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: color 0.15s;
+    }
+    .option:first-child { border-top: 1px solid #eee; }
+    .option:hover { color: #000; }
+    .option.selected { color: #000; font-weight: 500; }
+    .arrow { font-size: 18px; color: #ccc; }
+    .option.selected .arrow { color: #111; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="meta">Question 2 / 5</div>
+    <div class="progress"><div class="progress-fill"></div></div>
+    <h1>Where in the world would you most want to wake up?</h1>
+    <div class="options">
+      <div class="option selected">A mountain cabin in the Alps <span class="arrow">→</span></div>
+      <div class="option">A buzzing Tokyo apartment <span class="arrow">→</span></div>
+      <div class="option">A beach hut in the Maldives <span class="arrow">→</span></div>
+      <div class="option">A rooftop flat in New York City <span class="arrow">→</span></div>
+    </div>
+  </div>
+</body>
+</html>

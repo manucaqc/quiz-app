@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Inter:wght@400;500;600&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --background: #f5e6d3;
+  --foreground: #3d2b1a;
+}
+
+body {
+  background: linear-gradient(160deg, #f5e6d3, #ead5b7);
+  min-height: 100vh;
+  color: var(--foreground);
+  font-family: 'Inter', sans-serif;
+}

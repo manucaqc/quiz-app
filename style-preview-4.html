@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style 4 - Warm & Cozy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(160deg, #f5e6d3, #ead5b7);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background: #fffaf4;
+      border-radius: 20px;
+      padding: 44px;
+      max-width: 520px;
+      width: 100%;
+      box-shadow: 0 8px 32px rgba(120, 80, 40, 0.12);
+      border: 1px solid #e8d5b7;
+    }
+    .meta {
+      font-size: 12px;
+      font-weight: 500;
+      color: #a07850;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 16px;
+    }
+    .progress {
+      background: #e8d5b7;
+      height: 6px;
+      border-radius: 4px;
+      margin-bottom: 32px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      background: linear-gradient(90deg, #c47a3a, #e8a060);
+      width: 40%;
+      height: 100%;
+      border-radius: 4px;
+    }
+    h1 {
+      font-family: 'Lora', serif;
+      font-size: 24px;
+      font-weight: 600;
+      color: #3d2b1a;
+      margin-bottom: 28px;
+      line-height: 1.4;
+    }
+    .options { display: flex; flex-direction: column; gap: 10px; }
+    .option {
+      background: #fff8f0;
+      border: 2px solid #e8d5b7;
+      border-radius: 12px;
+      padding: 16px 20px;
+      font-size: 15px;
+      color: #5a3d28;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: all 0.2s;
+    }
+    .option:hover { border-color: #c47a3a; background: #fef3e8; }
+    .option.selected { border-color: #c47a3a; background: #fef3e8; }
+    .icon { font-size: 20px; }
+    .option.selected { font-weight: 500; color: #3d2b1a; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="meta">☕ Question 2 of 5</div>
+    <div class="progress"><div class="progress-fill"></div></div>
+    <h1>Where in the world would you most want to wake up?</h1>
+    <div class="options">
+      <div class="option selected"><span class="icon">🗻</span> A mountain cabin in the Alps</div>
+      <div class="option"><span class="icon">🏙️</span> A buzzing Tokyo apartment</div>
+      <div class="option"><span class="icon">🏝️</span> A beach hut in the Maldives</div>
+      <div class="option"><span class="icon">🌃</span> A rooftop flat in New York City</div>
+    </div>
+  </div>
+</body>
+</html>
